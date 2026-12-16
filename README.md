@@ -8,8 +8,8 @@ Math–Computer Science student at **Brown University** (Sc.B., PLME 8-year Sc.B
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**MFC-RL-Aeration**](https://github.com/tpanja/MFC-RL-Aeration) | Deep reinforcement learning (DQN) controller that decides when to aerate a wastewater microbial fuel cell, running on a Raspberry Pi IoT system. Raised average voltage 17% and cut aeration time 33% over four months of real-world trials | Python, TensorFlow, keras-rl, Raspberry Pi, Firebase |
 | [**pheno-forecast26**](https://github.com/tpanja/pheno-forecast26) | 7-day-ahead maple pollen forecasts at 15 US stations. LightGBM with weather + MODIS vegetation data reaches R² 0.83, beating climatology and persistence baselines | R, LightGBM, MODIS, Daymet |
-| [**MFC-RL-Aeration**](https://github.com/tpanja/MFC-RL-Aeration) | Deep reinforcement learning (DQN) controller for microbial fuel cell aeration, with a Raspberry Pi IoT sensor system and Firebase data pipeline | Python, TensorFlow, keras-rl, Raspberry Pi, Firebase |
 | [**Parkinson-Detect**](https://github.com/tpanja/Parkinson-Detect) | Web app that screens for Parkinson's disease from a phone photo of a hand drawing, using OpenCV to find and straighten the drawing and a CNN to classify it | Python, TensorFlow, OpenCV, Streamlit |
 | [**Dementia-AI**](https://github.com/tpanja/Dementia-AI) | Detects signs of dementia from the Clock Drawing Test with on-device AI | Swift, Core ML |
 | [**BearBus**](https://github.com/tpanja/bearbus-site) | iOS app for live campus shuttle tracking, with arrival times predicted by a model trained on real trips | Swift, ML |
