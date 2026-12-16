@@ -9,6 +9,7 @@ Math–Computer Science student at **Brown University** (Sc.B., PLME 8-year Sc.B
 | Project | What it does | Stack |
 |---|---|---|
 | [**MFC-RL-Aeration**](https://github.com/tpanja/MFC-RL-Aeration) | Deep reinforcement learning (DQN) controller that decides when to aerate a wastewater microbial fuel cell, running on a Raspberry Pi IoT system. Raised average voltage 17% and cut aeration time 33% over four months of real-world trials | Python, TensorFlow, keras-rl, Raspberry Pi, Firebase |
+| **Vitalwire** (private, team project) | iPad app for ambulance crews that listens during a call and builds the timeline, clinical scores and MIST/SBAR handoff, then sends it to the receiving ER over encrypted peer-to-peer. All AI runs on the iPad, so patient data never leaves the device: on-device speech recognition, speaker identification and fine-tuned fact-extraction models raise extraction F1 from 45% (rules alone) to 84% | Swift, Core ML, sherpa-onnx, llama.cpp, Python, Supabase |
 | [**pheno-forecast26**](https://github.com/tpanja/pheno-forecast26) | 7-day-ahead maple pollen forecasts at 15 US stations. LightGBM with weather + MODIS vegetation data reaches R² 0.83, beating climatology and persistence baselines | R, LightGBM, MODIS, Daymet |
 | [**Parkinson-Detect**](https://github.com/tpanja/Parkinson-Detect) | Web app that screens for Parkinson's disease from a phone photo of a hand drawing, using OpenCV to find and straighten the drawing and a CNN to classify it | Python, TensorFlow, OpenCV, Streamlit |
 | [**Dementia-AI**](https://github.com/tpanja/Dementia-AI) | Detects signs of dementia from the Clock Drawing Test with on-device AI | Swift, Core ML |
@@ -29,7 +30,7 @@ Math–Computer Science student at **Brown University** (Sc.B., PLME 8-year Sc.B
 
 - **Languages:** Python · R · Swift · C++ · Java · HTML/CSS
 - **ML & data:** TensorFlow / Keras · LightGBM · Core ML · OpenCV · Jupyter
-- **Tools:** Streamlit · Firebase · Raspberry Pi · Arduino · Git
+- **Tools:** Streamlit · Firebase · Supabase · Raspberry Pi · Arduino · Git
 
 ### Connect
 
