@@ -29,7 +29,7 @@ Math–Computer Science student at **Brown University** (Sc.B., PLME 8-year Sc.B
 
 - **Languages:** Python · R · Swift · C++ · Java · HTML/CSS
 - **ML & data:** TensorFlow / Keras · LightGBM · Core ML · OpenCV · Jupyter
-- **Tools:** Streamlit · Firebase · Raspberry Pi · Arduino · Git
+- **Tools:** Streamlit · Firebase · Supabase · Raspberry Pi · Arduino · Git
 
 ### Connect
 
