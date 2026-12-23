@@ -13,7 +13,6 @@ Math–Computer Science student at **Brown University** (Sc.B., PLME 8-year Sc.B
 | [**pheno-forecast26**](https://github.com/tpanja/pheno-forecast26) | 7-day-ahead maple pollen forecasts at 15 US stations. LightGBM with weather + MODIS vegetation data reaches R² 0.83, beating climatology and persistence baselines | R, LightGBM, MODIS, Daymet |
 | [**Dementia-AI**](https://github.com/tpanja/Dementia-AI) | iPad screening prototype that scores a hand-drawn Clock Drawing Test from 0 to 5 with on-device AI | Swift, Core ML |
 | [**BearBus**](https://github.com/tpanja/bearbus-site) | iOS app for live campus shuttle tracking, with arrival times predicted by a model trained on real trips | Swift, ML |
-| [**UltraSave**](https://github.com/tpanja/UltraSave-Smart-Lighting-System) | Arduino IoT smart lighting that switches lights based on room occupancy to save energy | C++, Arduino |
 
 ### Selected awards
 
