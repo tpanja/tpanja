@@ -1,6 +1,6 @@
 ## Hi, I'm Tanay Panja 👋
 
-Math–Computer Science student at **Brown University** (Sc.B., PLME 8-year Sc.B./M.D. program) from Ann Arbor, Michigan. I build machine learning systems for health and environmental problems, from forecasting models and reinforcement learning controllers to diagnostic apps people can use.
+Applied Mathematics–Computer Science and Health and Human Biology student at **Brown University** (PLME, Sc.B./M.D.) and nationally registered EMT (NREMT) from Ann Arbor, Michigan. I build machine learning systems for health and environmental problems, from forecasting models and reinforcement learning controllers to diagnostic apps people can use.
 
 **Interests:** machine learning · AI for healthcare · environmental data science · IoT and hardware
 
@@ -8,10 +8,11 @@ Math–Computer Science student at **Brown University** (Sc.B., PLME 8-year Sc.B
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**BearBus**](https://apps.apple.com/us/app/bearbus/id6816175995) | Live shuttle tracking for Brown on iOS and Android, 500+ downloads. An on-device gradient-boosted model trained on 2.9M rows averages 2.0 minutes of arrival error, against 4.6 for the official app | Swift, Kotlin, Python |
+| [**Wren**](https://devpost.com/software/fonos-a-throat-band-so-people-with-als-can-be-understood) (team of four) | Throat band that voices dysarthric speech in ALS, streaming a contact mic and piezo sensors over Bluetooth to an iPhone app. 🏆 Best Hardware Hack, HackPrinceton (2026) | ESP32-S3, Arduino C++, SwiftUI |
 | [**MFC-RL-Aeration**](https://github.com/tpanja/MFC-RL-Aeration) | Deep reinforcement learning (DQN) controller that decides when to aerate a wastewater microbial fuel cell, running on a Raspberry Pi IoT system. Raised average voltage 17% and cut aeration time 33% over four months of real-world trials. 🏆 U.S. Presidential AI Challenge, Michigan State Winner (2026) | Python, TensorFlow, keras-rl, Raspberry Pi, Firebase |
 | [**pheno-forecast26**](https://github.com/tpanja/pheno-forecast26) | 7-day-ahead maple pollen forecasts at 15 US stations. LightGBM with weather + MODIS vegetation data reaches R² 0.83, beating climatology and persistence baselines | R, LightGBM, MODIS, Daymet |
 | [**Dementia-AI**](https://github.com/tpanja/Dementia-AI) | iPad screening prototype that scores a hand-drawn Clock Drawing Test from 0 to 5 with on-device AI | Swift, Core ML |
-| [**BearBus**](https://github.com/tpanja/bearbus-site) | iOS app for live campus shuttle tracking, with arrival times predicted by a model trained on real trips | Swift, ML |
 
 ### Selected awards
 
