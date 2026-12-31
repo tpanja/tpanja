@@ -1,6 +1,6 @@
 ## Hi, I'm Tanay Panja 👋
 
-Applied Mathematics–Computer Science and Health and Human Biology student at **Brown University** (PLME, Sc.B./M.D.) and nationally registered EMT (NREMT) from Ann Arbor, Michigan. I build machine learning systems for health and environmental problems, from forecasting models and reinforcement learning controllers to diagnostic apps people can use.
+Applied Mathematics–Computer Science and Health and Human Biology student at **Brown University**, in the Program in Liberal Medical Education (PLME, a combined bachelor’s and M.D. program), and nationally registered EMT (NREMT) from Ann Arbor, Michigan. I build machine learning systems for health and environmental problems, from forecasting models and reinforcement learning controllers to diagnostic apps people can use.
 
 **Interests:** machine learning · AI for healthcare · environmental data science · IoT and hardware
 
